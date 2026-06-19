@@ -1,8 +1,24 @@
+export interface Tag {
+  id: string;
+  name: string;
+  color: string;
+}
+
+export interface SequenceGroup {
+  id: string;
+  name: string;
+  tagIds: string[];
+  sequenceIds: string[];
+  createdAt: number;
+}
+
 export interface Sequence {
   id: string;
   name: string;
-  data: string;  // ACGT nucleotides
+  data: string;
   length: number;
+  tagIds: string[];
+  source?: string;
 }
 
 export interface AlignmentResult {
